@@ -20,7 +20,9 @@ pipeline {
             steps {
                 sh '''
                 sudo cp target/*.war /opt/tomcat9/webapps/ROOT.war
-                sudo systemctl restart tomcat
+                sudo /opt/tomcat9/bin/shutdown.sh || true 
+                sleep 5
+                sudo /opt/tomcat9/bin/startup.sh
                 '''
             }
         }
