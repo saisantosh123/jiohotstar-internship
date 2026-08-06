@@ -28,7 +28,7 @@ com.example.model.User currentUser =
         <img src="./assets/img/logo (1).svg" class="logo" alt="Logo">
        <ul class="nav-links">
     <li class="nav-items"><a href="index.jsp">Home</a></li>
-    <li class="nav-items"><a href="movies">Movie</a></li>
+    <li class="nav-items"><a href="movies">Movies here</a></li>
     <li class="nav-items"><a href="watchlist">Watchlist</a></li>
     <li class="nav-items"><a href="profile.jsp">Profile</a></li>
 </ul>
