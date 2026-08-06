@@ -23,7 +23,7 @@
         <img src="./assets/img/logo (1).svg" class="logo" alt="Logo">
         <ul class="nav-links">
             <li class="nav-items"><a href="${pageContext.request.contextPath}/tv">TV</a></li>
-            <li class="nav-items"><a href="${pageContext.request.contextPath}/movies">Movies</a></li>
+            <li class="nav-items"><a href="${pageContext.request.contextPath}/movies">Movies page</a></li>
             <li class="nav-items"><a href="${pageContext.request.contextPath}/sports">Sports</a></li>
             <li class="nav-items"><a href="${pageContext.request.contextPath}/premium">Premium</a></li>
             <li class="nav-items"><a href="${pageContext.request.contextPath}/disney">Disney+</a></li>
